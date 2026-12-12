@@ -43,6 +43,7 @@ CS 330 Collision Detection, optimized with a uniform grid for spatial partitioni
 <ul>
   <li><a href="https://github.com/jhall90/CS330-Collision-Detection" target="_blank" rel="noopener">View the code on GitHub</a></li>
   <li><a href="https://github.com/jhall90/CS330-Collision-Detection/tree/v1.0-original" target="_blank" rel="noopener">View the original version</a></li>
+  <li><a href="./CS330-Algorithms-Narrative.pdf" target="_blank" rel="noopener">Read the narrative</a></li>
 </ul>
 
 ### Databases
