@@ -33,6 +33,7 @@ CS 320 Contact, Task, and Appointment Services, rebuilt as a secured Spring Boot
 <ul>
   <li><a href="https://github.com/jhall90/CS320-Contact-Task-Appointment-Services" target="_blank" rel="noopener">View the code on GitHub</a></li>
   <li><a href="https://github.com/jhall90/CS320-Contact-Task-Appointment-Services/tree/v1.0-original" target="_blank" rel="noopener">View the original version</a></li>
+  <li><a href="./CS320-Software-Design-Narrative.pdf" target="_blank" rel="noopener">Read the narrative</a></li>
 </ul>
 
 ### Algorithms and Data Structures
