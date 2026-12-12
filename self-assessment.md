@@ -29,7 +29,7 @@ My CS 330 enhancement is where this came together. The original collision detect
 
 CS 465 was my first time building a full stack application from end to end, with an Express and MongoDB back end, a REST API, and an Angular admin app. It taught me to think about each layer separately and about the contract between them. It also taught me not to trust a guide blindly. The course materials targeted an older version of Angular than the one I was running, so I had to read the current documentation and adapt.
 
-For my software design enhancement, I rebuilt my CS 320 contact, task, and appointment services as a layered Spring Boot REST API with input validation, consistent error responses, and 47 automated tests. For databases, I enhanced my CS 340 Grazioso Salvare dashboard with compound and unique indexes, schema validation, an atomic counter for record numbers, and aggregation pipelines that do the heavy lifting inside MongoDB instead of in Python. Running explain() before and after showed the main dashboard queries going from scanning all 10,000 documents to examining fewer than 20 each.
+For my software design enhancement, I rebuilt my CS 320 contact, task, and appointment services as a layered Spring Boot REST API with input validation, consistent error responses, and 49 automated tests. For databases, I enhanced my CS 340 Grazioso Salvare dashboard with compound and unique indexes, schema validation, an atomic counter for record numbers, and aggregation pipelines that do the heavy lifting inside MongoDB instead of in Python. Running explain() before and after showed the main dashboard queries going from scanning all 10,000 documents to examining fewer than 20 each.
 
 ## Security
 
