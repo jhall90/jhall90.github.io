@@ -16,8 +16,12 @@ A look at my experience in the Computer Science program, the skills I bring as a
 
 ## Code Review
 
-Coming soon.
+Before enhancing anything, I recorded a code review of each original artifact. Each video walks through the existing code, points out bugs and weak spots, and explains the enhancements I planned.
 
+- [Artifact One: CS 320 Contact, Task, and Appointment Services](https://youtu.be/SBYMPiSY0FU)
+- [Artifact Two: CS 330 Collision Detection](https://youtu.be/yzvPchmIeM4)
+- [Artifact Three: CS 340 Grazioso Salvare Dashboard](https://youtu.be/GT1tawoNZaY)
+  
 ## Enhancements
 
 ### Software Design and Engineering
