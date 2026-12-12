@@ -10,7 +10,9 @@ Welcome to my ePortfolio for my Computer Science Capstone at Southern New Hampsh
 
 ## Professional Self-Assessment
 
-Coming soon.
+A look at my experience in the Computer Science program, the skills I bring as a software engineer, and how the three projects below fit together.
+
+[Read my professional self-assessment](./self-assessment.html)
 
 ## Code Review
 
