@@ -53,4 +53,5 @@ CS 340 Grazioso Salvare Dashboard, enhanced with indexing, aggregation pipelines
 <ul>
   <li><a href="https://github.com/jhall90/CS340-Grazioso-Salvare-Dashboard" target="_blank" rel="noopener">View the code on GitHub</a></li>
   <li><a href="https://github.com/jhall90/CS340-Grazioso-Salvare-Dashboard/tree/v1.0-original" target="_blank" rel="noopener">View the original version</a></li>
+  <li><a href="./CS340-Databases-Narrative.pdf" target="_blank" rel="noopener">Read the narrative</a></li>
 </ul>
